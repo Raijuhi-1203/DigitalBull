@@ -208,7 +208,7 @@
                     </div>
                 </div>
 
-                <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">
+               <%-- <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">
                     <div class="service-item">
                         <div class="service-inner">
                             <div class="service-img">
@@ -233,7 +233,7 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </div>--%>
 
                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.5s">
                     <div class="service-item">
@@ -262,7 +262,7 @@
                     </div>
                 </div>
 
-                <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.5s">
+               <%-- <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.5s">
                     <div class="service-item">
                         <div class="service-inner">
                             <div class="service-img">
@@ -314,7 +314,7 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </div>--%>
 
                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.1s">
                     <div class="service-item">
@@ -343,7 +343,7 @@
                     </div>
                 </div>
 
-                <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.1s">
+                <%--<div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.1s">
                     <div class="service-item">
                         <div class="service-inner">
                             <div class="service-img">
@@ -422,7 +422,7 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </div>--%>
 
             </div>
         </div>

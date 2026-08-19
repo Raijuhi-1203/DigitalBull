@@ -256,8 +256,6 @@
                     <img src="img/dblogo.webp"
                      fetchpriority="high"
                         decoding="async"
-                     width="120"
-                     height="100"
                      alt="Digital Bull Logo">
                 </asp:LinkButton>
 
@@ -276,13 +274,13 @@
                             <a href="#" class="nav-link dropdown" data-bs-toggle="dropdown">Service</a>
                             <div class="dropdown-menu m-0">
 
-                                <asp:LinkButton ID="digital_marketing_with_growth" runat="server" CssClass="dropdown-item" OnClick="digital_marketing_with_growth_Click">Digital marketing with growth</asp:LinkButton>
+                                <%--<asp:LinkButton ID="digital_marketing_with_growth" runat="server" CssClass="dropdown-item" OnClick="digital_marketing_with_growth_Click">Digital marketing with growth</asp:LinkButton>--%>
                                 <asp:LinkButton ID="seo" runat="server" CssClass="dropdown-item" OnClick="seo_Click">Search engine Optimisation</asp:LinkButton>
                                 <asp:LinkButton ID="website_app_development" runat="server" CssClass="dropdown-item" OnClick="website_app_development_Click">Website & app Development</asp:LinkButton>
                                 <asp:LinkButton ID="social_media_marketing" runat="server" CssClass="dropdown-item" OnClick="social_media_marketing_Click">Social Media Marketing</asp:LinkButton>
-                                <asp:LinkButton ID="paid_ads_campaigns" runat="server" CssClass="dropdown-item" OnClick="paid_ads_campaigns_Click">Paid Search Ads Campaigns</asp:LinkButton>
-                                <asp:LinkButton ID="customised_software_development" runat="server" CssClass="dropdown-item" OnClick="customised_software_development_Click">Customised software development</asp:LinkButton>
-                                <asp:LinkButton ID="content_creation_marketing" runat="server" CssClass="dropdown-item" OnClick="content_creation_marketing_Click">Content creation & marketing</asp:LinkButton>
+                                <%--<asp:LinkButton ID="paid_ads_campaigns" runat="server" CssClass="dropdown-item" OnClick="paid_ads_campaigns_Click">Paid Search Ads Campaigns</asp:LinkButton>--%>
+                                <asp:LinkButton ID="customised_software_development" runat="server" CssClass="dropdown-item" OnClick="customised_software_development_Click">Software development</asp:LinkButton>
+                                <%--<asp:LinkButton ID="content_creation_marketing" runat="server" CssClass="dropdown-item" OnClick="content_creation_marketing_Click">Content creation & marketing</asp:LinkButton>
                                 <asp:LinkButton ID="paid_social_ads_campaign" runat="server" CssClass="dropdown-item" OnClick="paid_social_ads_campaign_Click">Paid social ads campaigns</asp:LinkButton>
                                 <asp:LinkButton ID="hosting_data_managment" runat="server" CssClass="dropdown-item" OnClick="hosting_data_managment_Click">Hosting & data management</asp:LinkButton>
                                 <asp:LinkButton ID="landing_page_development" runat="server" CssClass="dropdown-item" OnClick="landing_page_development_Click">Landing page development</asp:LinkButton>
@@ -291,7 +289,7 @@
                                 <asp:LinkButton ID="google_business_profile" runat="server" CssClass="dropdown-item" OnClick="google_business_profile_Click">Google business profile</asp:LinkButton>
                                 <asp:LinkButton ID="hotel_listing" runat="server" CssClass="dropdown-item" OnClick="hotel_listing_Click">OTA management service</asp:LinkButton>
                                 <asp:LinkButton ID="display_ads_campaign" runat="server" CssClass="dropdown-item" OnClick="display_ads_campaign_Click">Display ads campaigns</asp:LinkButton>
-                                <asp:LinkButton ID="business_consulting" runat="server" CssClass="dropdown-item" OnClick="business_consulting_Click">Business consulting</asp:LinkButton>
+                                <asp:LinkButton ID="business_consulting" runat="server" CssClass="dropdown-item" OnClick="business_consulting_Click">Business consulting</asp:LinkButton>--%>
 
                             </div>
                         </div>
@@ -304,7 +302,7 @@
 
                     </div>
 
-                    <asp:LinkButton ID="contact2" runat="server" CssClass="btn btn-primary border-secondary rounded-pill py-2 px-4 px-lg-3 mb-3 mb-md-3 mb-lg-0" OnClick="contact2_Click">Request a Call</asp:LinkButton>
+                    <asp:LinkButton ID="contact2" runat="server" CssClass="btn btn-primary border-secondary rounded-pill py-2 px-4 px-lg-3 mb-3 mb-md-3 mb-lg-0" OnClick="contact2_Click">Consult Free Demo</asp:LinkButton>
 
                     <%--<a href="https://wa.link/05bz8m" class="btn btn-green border-secondary rounded-pill py-2 px-4 px-lg-3 mb-3 mb-md-3 mb-lg-0" style="margin-left: 5px;"><i class="fab fa-whatsapp"></i></a>--%>
                 </div>
