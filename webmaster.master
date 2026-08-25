@@ -10,109 +10,109 @@
     <title>Best Digital Marketing Agency in Gorakhpur | SEO, Website & Ads Services</title>
 
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
 
-    {
-      "@type": "Organization",
-      "@id": "https://digitalbull.in/#organization",
-      "name": "Digital Bull",
-      "url": "https://digitalbull.in",
-      "logo": "https://digitalbull.in/img/dblogo.webp",
-      "email": "helpdigitalbulls@gmail.com",
-      "telephone": "+91-9044815507",
-      "sameAs": [
-        "https://www.google.com/maps/place/Digital+Bull%E2%84%A2%7C+Digital+Marketing+Agency+in+Gorakhpur/@26.7538546,83.3700101,17z/data=!3m1!4b1!4m6!3m5!1s0x399145f2e8cdec9d:0xc0262f61d0993209!8m2!3d26.7538546!4d83.3700101!16s%2Fg%2F11y51vs_2c?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D",
-        "https://www.facebook.com/digitalbulljs",
-        "https://www.instagram.com/digitalbulljs/",
-        "https://www.linkedin.com/company/104122575/"
-      ]
-    },
+            {
+              "@type": "Organization",
+              "@id": "https://digitalbull.in/#organization",
+              "name": "Digital Bull",
+              "url": "https://digitalbull.in",
+              "logo": "https://digitalbull.in/img/dblogo.webp",
+              "email": "helpdigitalbulls@gmail.com",
+              "telephone": "+91-9044815507",
+              "sameAs": [
+                "https://www.google.com/maps/place/Digital+Bull%E2%84%A2%7C+Digital+Marketing+Agency+in+Gorakhpur/@26.7538546,83.3700101,17z/data=!3m1!4b1!4m6!3m5!1s0x399145f2e8cdec9d:0xc0262f61d0993209!8m2!3d26.7538546!4d83.3700101!16s%2Fg%2F11y51vs_2c?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D",
+                "https://www.facebook.com/digitalbulljs",
+                "https://www.instagram.com/digitalbulljs/",
+                "https://www.linkedin.com/company/104122575/"
+              ]
+            },
 
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://digitalbull.in/#localbusiness",
-      "name": "Digital Bull",
-      "url": "https://digitalbull.in",
-      "image": "https://digitalbull.in/img/dblogo.webp",
-      "description": "Digital Bull is a leading Digital Marketing Agency in Gorakhpur offering SEO, Local SEO, Website Development, Google Ads, Social Media Marketing, Content Marketing and Lead Generation Services.",
-      "telephone": "+91-9044815507",
-      "email": "helpdigitalbulls@gmail.com",
-      "priceRange": "₹₹",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Third Floor, Mobile Plaza, Shop No 404, 405, Khowa Mandi Rd, Golghar",
-        "addressLocality": "Gorakhpur",
-        "addressRegion": "Uttar Pradesh",
-        "postalCode": "273001",
-        "addressCountry": "IN"
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Gorakhpur"
-        },
-        {
-          "@type": "State",
-          "name": "Uttar Pradesh"
-        },
-        {
-          "@type": "Country",
-          "name": "India"
+            {
+              "@type": "ProfessionalService",
+              "@id": "https://digitalbull.in/#localbusiness",
+              "name": "Digital Bull",
+              "url": "https://digitalbull.in",
+              "image": "https://digitalbull.in/img/dblogo.webp",
+              "description": "Digital Bull is a leading Digital Marketing Agency in Gorakhpur offering SEO, Local SEO, Website Development, Google Ads, Social Media Marketing, Content Marketing and Lead Generation Services.",
+              "telephone": "+91-9044815507",
+              "email": "helpdigitalbulls@gmail.com",
+              "priceRange": "₹₹",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Third Floor, Mobile Plaza, Shop No 404, 405, Khowa Mandi Rd, Golghar",
+                "addressLocality": "Gorakhpur",
+                "addressRegion": "Uttar Pradesh",
+                "postalCode": "273001",
+                "addressCountry": "IN"
+              },
+              "areaServed": [
+                {
+                  "@type": "City",
+                  "name": "Gorakhpur"
+                },
+                {
+                  "@type": "State",
+                  "name": "Uttar Pradesh"
+                },
+                {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              ],
+              "sameAs": [
+                "https://www.google.com/maps/place/Digital+Bull%E2%84%A2%7C+Digital+Marketing+Agency+in+Gorakhpur/@26.7538546,83.3700101,17z/data=!3m1!4b1!4m6!3m5!1s0x399145f2e8cdec9d:0xc0262f61d0993209!8m2!3d26.7538546!4d83.3700101!16s%2Fg%2F11y51vs_2c?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D",
+                "https://www.facebook.com/digitalbulljs",
+                "https://www.instagram.com/digitalbulljs/",
+                "https://www.linkedin.com/company/104122575/"
+              ]
+            },
+
+            {
+              "@type": "WebSite",
+              "@id": "https://digitalbull.in/#website",
+              "url": "https://digitalbull.in",
+              "name": "Digital Bull",
+              "publisher": {
+                "@id": "https://digitalbull.in/#organization"
+              }
+            },
+
+            {
+              "@type": "FAQPage",
+              "@id": "https://digitalbull.in/#faq",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What services does Digital Bull provide?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Digital Bull provides SEO, Local SEO, Website Development, Google Ads Management, Social Media Marketing, Content Marketing and Lead Generation services."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do you provide Local SEO services in Gorakhpur?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, Digital Bull specializes in Local SEO and Google Business Profile Optimization for businesses in Gorakhpur and across Uttar Pradesh."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can Digital Bull help generate business leads?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, our digital marketing strategies focus on generating quality leads through SEO, Google Ads and social media campaigns."
+                  }
+                }
+              ]
+            }
+
+          ]
         }
-      ],
-      "sameAs": [
-        "https://www.google.com/maps/place/Digital+Bull%E2%84%A2%7C+Digital+Marketing+Agency+in+Gorakhpur/@26.7538546,83.3700101,17z/data=!3m1!4b1!4m6!3m5!1s0x399145f2e8cdec9d:0xc0262f61d0993209!8m2!3d26.7538546!4d83.3700101!16s%2Fg%2F11y51vs_2c?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D",
-        "https://www.facebook.com/digitalbulljs",
-        "https://www.instagram.com/digitalbulljs/",
-        "https://www.linkedin.com/company/104122575/"
-      ]
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://digitalbull.in/#website",
-      "url": "https://digitalbull.in",
-      "name": "Digital Bull",
-      "publisher": {
-        "@id": "https://digitalbull.in/#organization"
-      }
-    },
-
-    {
-      "@type": "FAQPage",
-      "@id": "https://digitalbull.in/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What services does Digital Bull provide?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Digital Bull provides SEO, Local SEO, Website Development, Google Ads Management, Social Media Marketing, Content Marketing and Lead Generation services."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you provide Local SEO services in Gorakhpur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, Digital Bull specializes in Local SEO and Google Business Profile Optimization for businesses in Gorakhpur and across Uttar Pradesh."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Digital Bull help generate business leads?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, our digital marketing strategies focus on generating quality leads through SEO, Google Ads and social media campaigns."
-          }
-        }
-      ]
-    }
-
-  ]
-}
     </script>
 
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="qPTdKm2B7QRygbFd+l0WuQ" async></script>
@@ -217,14 +217,6 @@
 <body>
     <form id="form1" runat="server">
 
-        <!-- Spinner Start -->
-        <%--<div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-            <div class="spinner-border text-secondary" style="width: 3rem; height: 3rem;" role="status">
-                <span class="sr-only">Loading...</span>
-            </div>
-        </div>--%>
-        <!-- Spinner End -->
-
         <!-- Topbar Start -->
         <div class="container-fluid bg-primary px-5 d-none d-lg-block">
             <div class="row gx-0 align-items-center">
@@ -273,13 +265,13 @@
                         <div class="nav-item dropdown">
                             <a href="#" class="nav-link dropdown" data-bs-toggle="dropdown">Service</a>
                             <div class="dropdown-menu m-0">
-
-                                <%--<asp:LinkButton ID="digital_marketing_with_growth" runat="server" CssClass="dropdown-item" OnClick="digital_marketing_with_growth_Click">Digital marketing with growth</asp:LinkButton>--%>
-                                <asp:LinkButton ID="seo" runat="server" CssClass="dropdown-item" OnClick="seo_Click">Search engine Optimisation</asp:LinkButton>
-                                <asp:LinkButton ID="website_app_development" runat="server" CssClass="dropdown-item" OnClick="website_app_development_Click">Website & app Development</asp:LinkButton>
+                                <asp:LinkButton ID="digital_marketing_with_growth" runat="server" CssClass="dropdown-item" OnClick="digital_marketing_with_growth_Click">Digital Marketing</asp:LinkButton>
                                 <asp:LinkButton ID="social_media_marketing" runat="server" CssClass="dropdown-item" OnClick="social_media_marketing_Click">Social Media Marketing</asp:LinkButton>
+                                <asp:LinkButton ID="seo" runat="server" CssClass="dropdown-item" OnClick="seo_Click">Search engine Optimisation OR AIO</asp:LinkButton>
+                                <asp:LinkButton ID="website_app_development" runat="server" CssClass="dropdown-item" OnClick="website_app_development_Click">Website & app Development</asp:LinkButton>
                                 <%--<asp:LinkButton ID="paid_ads_campaigns" runat="server" CssClass="dropdown-item" OnClick="paid_ads_campaigns_Click">Paid Search Ads Campaigns</asp:LinkButton>--%>
-                                <asp:LinkButton ID="customised_software_development" runat="server" CssClass="dropdown-item" OnClick="customised_software_development_Click">Software development</asp:LinkButton>
+                                <asp:LinkButton ID="customised_software_development" runat="server" CssClass="dropdown-item" OnClick="customised_software_development_Click">Software Development</asp:LinkButton>
+                                <asp:LinkButton ID="performance_marketing" runat="server" CssClass="dropdown-item" OnClick="performance_marketing_Click">Performance Marketing</asp:LinkButton>
                                 <%--<asp:LinkButton ID="content_creation_marketing" runat="server" CssClass="dropdown-item" OnClick="content_creation_marketing_Click">Content creation & marketing</asp:LinkButton>
                                 <asp:LinkButton ID="paid_social_ads_campaign" runat="server" CssClass="dropdown-item" OnClick="paid_social_ads_campaign_Click">Paid social ads campaigns</asp:LinkButton>
                                 <asp:LinkButton ID="hosting_data_managment" runat="server" CssClass="dropdown-item" OnClick="hosting_data_managment_Click">Hosting & data management</asp:LinkButton>
@@ -290,7 +282,6 @@
                                 <asp:LinkButton ID="hotel_listing" runat="server" CssClass="dropdown-item" OnClick="hotel_listing_Click">OTA management service</asp:LinkButton>
                                 <asp:LinkButton ID="display_ads_campaign" runat="server" CssClass="dropdown-item" OnClick="display_ads_campaign_Click">Display ads campaigns</asp:LinkButton>
                                 <asp:LinkButton ID="business_consulting" runat="server" CssClass="dropdown-item" OnClick="business_consulting_Click">Business consulting</asp:LinkButton>--%>
-
                             </div>
                         </div>
 
@@ -371,11 +362,11 @@
                     <div class="footer-item d-flex flex-column">
                         <h4 class="text-secondary mb-4">We Offer</h4>
 
-                        <a id="hosting_data" runat="server" class=""><i class="fas fa-angle-right me-2"></i>Hosting & data management</a>
-                        <a id="paid_social" runat="server" class=""><i class="fas fa-angle-right me-2"></i>Paid social ads campaigns</a>
-                        <a id="content_creation" runat="server" class=""><i class="fas fa-angle-right me-2"></i>Content creation & marketing</a>
-                        <a id="customised_software" runat="server" class=""><i class="fas fa-angle-right me-2"></i>Customised software development</a>
-                        <a id="website_app" runat="server" class=""><i class="fas fa-angle-right me-2"></i>Website & app Development</a>
+                        <a id="hosting_data" runat="server" class=""><i class="fas fa-angle-right me-2"></i>Digital Marketing</a>
+                        <a id="paid_social" runat="server" class=""><i class="fas fa-angle-right me-2"></i>Social Media Marketing</a>
+                        <a id="content_creation" runat="server" class=""><i class="fas fa-angle-right me-2"></i>SEO Or AIO</a>
+                        <a id="customised_software" runat="server" class=""><i class="fas fa-angle-right me-2"></i>Software Development</a>
+                        <a id="website_app" runat="server" class=""><i class="fas fa-angle-right me-2"></i>Website & App Development</a>
 
                         <img width="130" height="60" loading="lazy" decoding="async" src="img/gpartner.webp" style="margin-top: 10px;" />
                     </div>

@@ -35,6 +35,8 @@
         routes.MapPageRoute("Contact", "contact", "~/contact.aspx");
         routes.MapPageRoute("Term", "terms", "~/term-condition.aspx");
         routes.MapPageRoute("Privacy", "privacy", "~/privacy-policy.aspx");
+        routes.MapPageRoute("Performance Marekting", "performance-marekting", "~/performance-marekting.aspx");
+        routes.MapPageRoute("Get Qutation", "get-qutation", "~/get-qutation.aspx");
 
         // Portfolio
         routes.MapPageRoute("Prayas", "prayas nasha mukti kendra gorakhpur", "~/prayas-nasha-mukti-kendra.aspx");

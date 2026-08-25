@@ -16,9 +16,9 @@ public partial class webmaster : System.Web.UI.MasterPage
             digital_marketing_in_arrah.HRef = GetRouteUrl("Digital Marketing In Ara", null);
             digital_marketing_in_chapra.HRef = GetRouteUrl("Digital Marketing In Chapra", null);
             video_reel.HRef = GetRouteUrl("Video & reel ads campaigns", null);
-            hosting_data.HRef = GetRouteUrl("Hosting & data management", null);
-            paid_social.HRef = GetRouteUrl("Paid social ads campaigns", null);
-            content_creation.HRef = GetRouteUrl("Content creation & marketing", null);
+            hosting_data.HRef = GetRouteUrl("Digital Maketing with Growth", null);
+            paid_social.HRef = GetRouteUrl("Social Media Marketing", null);
+            content_creation.HRef = GetRouteUrl("SEO", null);
             customised_software.HRef = GetRouteUrl("Customised software development", null);
             website_app.HRef = GetRouteUrl("Website App Development", null);
             term.HRef = GetRouteUrl("Term", null);
@@ -32,6 +32,7 @@ public partial class webmaster : System.Web.UI.MasterPage
     {
         Response.Redirect(GetRouteUrl("About", null));
     }
+    
 
     protected void digital_marketing_with_growth_Click(object sender, EventArgs e)
     {
@@ -155,5 +156,10 @@ public partial class webmaster : System.Web.UI.MasterPage
         Response.Redirect("https://digitalbull.in/");
     }
 
-    
+
+
+    protected void performance_marketing_Click(object sender, EventArgs e)
+    {
+        Response.Redirect(GetRouteUrl("Performance Marekting", null));
+    }
 }

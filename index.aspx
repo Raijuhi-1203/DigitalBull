@@ -183,6 +183,33 @@
                     <div class="service-item">
                         <div class="service-inner">
                             <div class="service-img">
+                                <img src="img/service-7.webp" class="img-fluid w-100 rounded" alt="Business consulting">
+                            </div>
+                            <div class="service-title">
+                                <div class="service-title-name">
+                                    <div class="bg-primary text-center rounded p-3 mx-5 mb-4">
+                                        <a href="#" class="h3 text-white mb-0">Digital Marketing</a>
+                                    </div>
+                                    <asp:LinkButton ID="LinkButton24" runat="server" CssClass="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" OnClick="LinkButton24_Click">Explore More</asp:LinkButton>
+                                </div>
+                                <div class="service-content pb-4">
+                                    <a href="#">
+                                        <h3 class="text-white mb-4 py-3">Digital Marketing</h3>
+                                    </a>
+                                    <div class="px-4">
+                                        <p class="mb-4 text-white">Digital Marketing helps businesses build online visibility, reach targeted audiences, generate quality leads, increase engagement, drive conversions, and achieve sustainable growth through effective data-driven marketing strategies.</p>
+                                        <asp:LinkButton ID="LinkButton25" runat="server" CssClass="btn btn-primary border-secondary rounded-pill py-3 px-5" OnClick="LinkButton25_Click">Explore More</asp:LinkButton>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item">
+                        <div class="service-inner">
+                            <div class="service-img">
                                 <img src="img/service-1.webp" class="img-fluid w-100 rounded" alt="Social Media Marketing">
                             </div>
                             <div class="service-title">
@@ -207,33 +234,6 @@
                         </div>
                     </div>
                 </div>
-
-               <%-- <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item">
-                        <div class="service-inner">
-                            <div class="service-img">
-                                <img src="img/service-3.webp" class="img-fluid w-100 rounded" alt="Content creation & marketing">
-                            </div>
-                            <div class="service-title">
-                                <div class="service-title-name">
-                                    <div class="bg-primary text-center rounded p-3 mx-5 mb-4">
-                                        <a href="#" class="h3 text-white mb-0">Content creation & marketing</a>
-                                    </div>
-                                    <asp:LinkButton ID="LinkButton15" runat="server" CssClass="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" OnClick="LinkButton15_Click">Explore More</asp:LinkButton>
-                                </div>
-                                <div class="service-content pb-4">
-                                    <a href="#">
-                                        <h3 class="text-white mb-4 py-3">Content creation & marketing</h3>
-                                    </a>
-                                    <div class="px-4">
-                                        <p class="mb-4 text-white">Our content marketing services help your business connect with its target audience by delivering valuable, relevant content. We build trust, establish authority, and position your brand as an industry leader—driving engagement, loyalty, and long-term growth.</p>
-                                        <asp:LinkButton ID="LinkButton14" runat="server" CssClass="btn btn-primary border-secondary rounded-pill py-3 px-5" OnClick="LinkButton14_Click">Explore More</asp:LinkButton>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>--%>
 
                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.5s">
                     <div class="service-item">
@@ -262,60 +262,6 @@
                     </div>
                 </div>
 
-               <%-- <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="service-item">
-                        <div class="service-inner">
-                            <div class="service-img">
-                                <img src="img/service-2.webp" class="img-fluid w-100 rounded" alt="Paid social ads campaigns">
-                            </div>
-                            <div class="service-title">
-                                <div class="service-title-name">
-                                    <div class="bg-primary text-center rounded p-3 mx-5 mb-4">
-                                        <a href="#" class="h3 text-white mb-0">Paid social ads campaigns</a>
-                                    </div>
-                                    <asp:LinkButton ID="LinkButton19" runat="server" CssClass="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" OnClick="LinkButton19_Click">Explore More</asp:LinkButton>
-                                </div>
-                                <div class="service-content pb-4">
-                                    <a href="#">
-                                        <h3 class="text-white mb-4 py-3">Paid social ads campaigns</h3>
-                                    </a>
-                                    <div class="px-4">
-                                        <p class="mb-4 text-white">We create and manage paid social ad campaigns across platforms like Facebook, Instagram, and LinkedIn to reach your ideal audience. Our data-driven approach boosts brand visibility, drives engagement, and maximizes ROI through targeted, high-converting ads.</p>
-                                        <asp:LinkButton ID="LinkButton18" runat="server" CssClass="btn btn-primary border-secondary rounded-pill py-3 px-5" OnClick="LinkButton18_Click">Explore More</asp:LinkButton>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item">
-                        <div class="service-inner">
-                            <div class="service-img">
-                                <img src="img/service-5.webp" class="img-fluid w-100 rounded" alt="Paid search ads campaigns">
-                            </div>
-                            <div class="service-title">
-                                <div class="service-title-name">
-                                    <div class="bg-primary text-center rounded p-3 mx-5 mb-4">
-                                        <a href="#" class="h3 text-white mb-0">Paid search ads campaigns</a>
-                                    </div>
-                                    <asp:LinkButton ID="LinkButton20" runat="server" CssClass="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" OnClick="LinkButton20_Click">Explore More</asp:LinkButton>
-                                </div>
-                                <div class="service-content pb-4">
-                                    <a href="#">
-                                        <h3 class="text-white mb-4 py-3">Paid search ads campaigns</h3>
-                                    </a>
-                                    <div class="px-4">
-                                        <p class="mb-4 text-white">Our team helps your business grow by running targeted ads on Google, driving quality traffic to your website. This strategic approach not only boosts visibility but also increases the sales of your products or services effectively and efficiently.</p>
-                                        <asp:LinkButton ID="LinkButton21" runat="server" CssClass="btn btn-primary border-secondary rounded-pill py-3 px-5" OnClick="LinkButton21_Click">Explore More</asp:LinkButton>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>--%>
-
                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.1s">
                     <div class="service-item">
                         <div class="service-inner">
@@ -343,52 +289,25 @@
                     </div>
                 </div>
 
-                <%--<div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="service-item">
-                        <div class="service-inner">
-                            <div class="service-img">
-                                <img src="img/service-7.webp" class="img-fluid w-100 rounded" alt="Business consulting">
-                            </div>
-                            <div class="service-title">
-                                <div class="service-title-name">
-                                    <div class="bg-primary text-center rounded p-3 mx-5 mb-4">
-                                        <a href="#" class="h3 text-white mb-0">Business consulting</a>
-                                    </div>
-                                    <asp:LinkButton ID="LinkButton24" runat="server" CssClass="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" OnClick="LinkButton24_Click">Explore More</asp:LinkButton>
-                                </div>
-                                <div class="service-content pb-4">
-                                    <a href="#">
-                                        <h3 class="text-white mb-4 py-3">Business consulting</h3>
-                                    </a>
-                                    <div class="px-4">
-                                        <p class="mb-4 text-white">Our business consulting services provide strategic guidance to help you make informed decisions, optimize operations, and achieve sustainable growth. We analyze your challenges, identify opportunities, and deliver actionable solutions.</p>
-                                        <asp:LinkButton ID="LinkButton25" runat="server" CssClass="btn btn-primary border-secondary rounded-pill py-3 px-5" OnClick="LinkButton25_Click">Explore More</asp:LinkButton>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.1s">
                     <div class="service-item">
                         <div class="service-inner">
                             <div class="service-img">
-                                <img src="img/service-8.webp" class="img-fluid w-100 rounded" alt="OTA management service">
+                                <img src="img/service-10.png" class="img-fluid w-100 rounded" alt="OTA management service">
                             </div>
                             <div class="service-title">
                                 <div class="service-title-name">
                                     <div class="bg-primary text-center rounded p-3 mx-5 mb-4">
-                                        <a href="#" class="h3 text-white mb-0">OTA management service</a>
+                                        <a href="#" class="h3 text-white mb-0">Software Development</a>
                                     </div>
                                     <asp:LinkButton ID="LinkButton27" runat="server" CssClass="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" OnClick="LinkButton27_Click">Explore More</asp:LinkButton>
                                 </div>
                                 <div class="service-content pb-4">
                                     <a href="#">
-                                        <h3 class="text-white mb-4 py-3">OTA management service</h3>
+                                        <h3 class="text-white mb-4 py-3">Software Development</h3>
                                     </a>
                                     <div class="px-4">
-                                        <p class="mb-4 text-white">Our OTA Management Service helps you effectively manage listings across platforms like Booking.com, Airbnb, and MakeMyTrip. We optimize your online presence, update content, manage bookings, and enhance visibility to increase occupancy rates and maximize your revenue effortlessly.</p>
+                                        <p class="mb-4 text-white">Software Development delivers customized, scalable, and secure software solutions designed to streamline business operations, improve productivity, automate processes, enhance customer experiences, and support long-term digital growth effectively.</p>
                                         <asp:LinkButton ID="LinkButton26" runat="server" CssClass="btn btn-primary border-secondary rounded-pill py-3 px-5" OnClick="LinkButton26_Click">Explore More</asp:LinkButton>
                                     </div>
                                 </div>
@@ -401,28 +320,28 @@
                     <div class="service-item">
                         <div class="service-inner">
                             <div class="service-img">
-                                <img src="img/service-9.webp" class="img-fluid w-100 rounded" alt="E-commerce management">
+                                <img src="img/service-11.png" class="img-fluid w-100 rounded" alt="E-commerce management">
                             </div>
                             <div class="service-title">
                                 <div class="service-title-name">
                                     <div class="bg-primary text-center rounded p-3 mx-5 mb-4">
-                                        <a href="#" class="h3 text-white mb-0">E-commerce management</a>
+                                        <a href="#" class="h3 text-white mb-0">Performance Marketing</a>
                                     </div>
                                     <asp:LinkButton ID="LinkButton28" runat="server" CssClass="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" OnClick="LinkButton28_Click">Explore More</asp:LinkButton>
                                 </div>
                                 <div class="service-content pb-4">
                                     <a href="#">
-                                        <h3 class="text-white mb-4 py-3">E-commerce management</h3>
+                                        <h3 class="text-white mb-4 py-3">Performance Marketing</h3>
                                     </a>
                                     <div class="px-4">
-                                        <p class="mb-4 text-white">Our E-Commerce Management service streamlines your online store operations from product listing and inventory updates to order processing and customer support. We optimize your platform for performance, visibility, and sales ensuring a seamless shopping experience that drives growth and customer satisfaction.</p>
+                                        <p class="mb-4 text-white">Performance Marketing is a results-driven digital marketing service focused on generating measurable business outcomes such as leads, sales, website traffic, app installs, calls, and conversions. Campaigns are continuously monitored and optimized based on real-time performance data to maximize ROI and reduce unnecessary advertising costs.</p>
                                         <asp:LinkButton ID="LinkButton29" runat="server" CssClass="btn btn-primary border-secondary rounded-pill py-3 px-5" OnClick="LinkButton29_Click">Explore More</asp:LinkButton>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                </div>--%>
+                </div>
 
             </div>
         </div>
@@ -446,7 +365,7 @@
                             <i class="fas fa-box-open fa-4x text-primary"></i>
                         </div>
                         <div class="feature-content d-flex flex-column">
-                            <h4 class="mb-3">Easy & Transparent Work</h4>
+                            <h5 class="mb-3">Easy & Transparent Work</h5>
                             <p class="mb-3">We keep things simple. You always know what we’re doing and how it’s helping your business grow.</p>
                         </div>
                     </div>
@@ -457,7 +376,7 @@
                             <i class="fas fa-book-reader fa-4x text-primary"></i>
                         </div>
                         <div class="feature-content d-flex flex-column">
-                            <h4 class="mb-3">Get More Customers</h4>
+                            <h5 class="mb-3">Get More Customers</h5>
                             <p class="mb-3">Our main goal is to bring more people to your business whether it's online or offline.</p>
 
                         </div>
@@ -470,7 +389,7 @@
                             <i class="fas fa-atlas fa-4x text-primary"></i>
                         </div>
                         <div class="feature-content d-flex flex-column">
-                            <h4 class="mb-3">Affordable & Result-Driven</h4>
+                            <h5 class="mb-3">Affordable & Result-Driven</h5>
                             <p class="mb-3">You don’t need a big budget to start. We offer pocket-friendly plans that deliver real results.</p>
                         </div>
                     </div>
@@ -481,7 +400,7 @@
                             <i class="fas fa-users fa-4x text-primary"></i>
                         </div>
                         <div class="feature-content d-flex flex-column">
-                            <h4 class="mb-3">Local Experts, Global Skills</h4>
+                            <h5 class="mb-3">Local Experts, Global Skills</h5>
                             <p class="mb-3">We understand your city, your market, and your audience and we use proven strategies that work anywhere.</p>
                         </div>
                     </div>
@@ -586,7 +505,7 @@
                         <asp:LinkButton ID="LinkButton30" runat="server" CssClass="btn btn-primary border-secondary rounded-pill mt-5" OnClick="LinkButton30_Click">View All</asp:LinkButton>
                         <%--<a class="btn btn-primary border-secondary rounded-pill mt-5" href="blog.aspx">View All</a>--%>
 
-    
+
     <!-- Blog End -->
 
     <!-- Testimonial Start -->
@@ -720,7 +639,7 @@
             </div>
             <div class="row">
                 <div class="col-md-1 p-1">
-                   <img src="/img/1.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Coca Cola" />
+                    <img src="/img/1.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Coca Cola" />
                 </div>
                 <div class="col-md-1 p-1">
                     <img src="/img/2.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Tanishq" />
@@ -735,25 +654,25 @@
                     <img src="/img/5.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Zee Learn" />
                 </div>
                 <div class="col-md-1 p-1">
-                    <img src="/img/6.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Bajaj"/>
+                    <img src="/img/6.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Bajaj" />
                 </div>
                 <div class="col-md-1 p-1">
-                    <img src="/img/7.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Peter England"/>
+                    <img src="/img/7.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Peter England" />
                 </div>
                 <div class="col-md-1 p-1">
-                    <img src="/img/8.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Feederal Bank"/>
+                    <img src="/img/8.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Feederal Bank" />
                 </div>
                 <div class="col-md-1 p-1">
-                    <img src="/img/9.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Superior Group"/>
+                    <img src="/img/9.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Superior Group" />
                 </div>
                 <div class="col-md-1 p-1">
-                    <img src="/img/10.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Sleepwell"/>
+                    <img src="/img/10.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Sleepwell" />
                 </div>
                 <div class="col-md-1 p-1">
-                    <img src="/img/11.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="MI"/>
+                    <img src="/img/11.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="MI" />
                 </div>
                 <div class="col-md-1 p-1">
-                    <img src="/img/12.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Dominos"/>
+                    <img src="/img/12.webp" style="width: 100%; height: auto; border: solid 1px #ff3131; border-radius: 10px; padding: 0px;" alt="Dominos" />
                 </div>
             </div>
             <div class="row">
@@ -774,7 +693,7 @@
                     <div class="sub-style">
                         <h3 class="sub-title text-primary pe-3">Let’s Connect</h3>
                     </div>
-                    
+
                     <div>
                         <div class="row g-4">
                             <div class="col-lg-12 col-xl-6">

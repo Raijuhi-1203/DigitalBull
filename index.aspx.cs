@@ -144,7 +144,7 @@ public partial class index : System.Web.UI.Page
 
     protected void LinkButton25_Click(object sender, EventArgs e)
     {
-        Response.Redirect(GetRouteUrl("Business consulting", null));
+        Response.Redirect(GetRouteUrl("Digital Maketing with Growth", null));
     }
 
     protected void LinkButton24_Click(object sender, EventArgs e)
@@ -159,7 +159,7 @@ public partial class index : System.Web.UI.Page
 
     protected void LinkButton26_Click(object sender, EventArgs e)
     {
-        Response.Redirect(GetRouteUrl("OTA management service", null));
+        Response.Redirect(GetRouteUrl("Customised software development", null));
     }
 
     protected void LinkButton28_Click(object sender, EventArgs e)
@@ -169,7 +169,7 @@ public partial class index : System.Web.UI.Page
 
     protected void LinkButton29_Click(object sender, EventArgs e)
     {
-        Response.Redirect(GetRouteUrl("E-commerce management", null));
+        Response.Redirect(GetRouteUrl("Performance Marekting", null));
     }
 
     protected void LinkButton30_Click(object sender, EventArgs e)

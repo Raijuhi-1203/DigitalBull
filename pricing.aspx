@@ -1,7 +1,227 @@
 ﻿<%@ Page Language="C#" EnableEventValidation="false" MasterPageFile="~/webmaster.master" AutoEventWireup="true" CodeFile="pricing.aspx.cs" Inherits="pricing" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="Server">
+   
+    <style>
+        /* =========================================
+   PACKAGE CARD DESIGN
+========================================= */
 
+        .package-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 100%;
+            border: 1px solid #e5e5e5;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+            .package-card:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+            }
+
+            .package-card.popular {
+                border: 2px solid #dc3545;
+            }
+
+            .package-card.enterprise {
+                border: 2px solid #222;
+            }
+
+        /* Header */
+
+        .package-header {
+            padding: 30px 20px;
+            text-align: center;
+            background: #f8f9fa;
+            border-bottom: 1px solid #eee;
+        }
+
+            .package-header h3 {
+                font-size: 24px;
+                font-weight: 700;
+                margin-bottom: 15px;
+                color: #222;
+            }
+
+        .package-price {
+            font-size: 25px;
+            font-weight: 700;
+            color: #dc3545;
+            margin-bottom: 15px;
+        }
+
+            .package-price span {
+                font-size: 13px;
+                color: #777;
+                font-weight: 400;
+            }
+
+        .package-header p {
+            margin: 0;
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Popular Badge */
+
+        .popular-badge {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: #dc3545;
+            color: #fff;
+            padding: 7px 18px;
+            font-size: 11px;
+            font-weight: 700;
+            border-radius: 0 0 0 12px;
+        }
+
+        /* Features */
+
+        .package-features {
+            padding: 10px 20px;
+            flex: 1;
+        }
+
+        .feature-row {
+            min-height: 48px;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            font-size: 13px;
+        }
+
+            .feature-row:last-child {
+                border-bottom: none;
+            }
+
+            .feature-row span:first-child {
+                color: #444;
+                font-weight: 500;
+                line-height: 1.4;
+            }
+
+            .feature-row b {
+                color: #222;
+                font-size: 13px;
+                text-align: right;
+                white-space: nowrap;
+            }
+
+            .feature-row img {
+                width: 18px;
+                height: 18px;
+                object-fit: contain;
+                flex-shrink: 0;
+            }
+
+        .not-available {
+            color: #999 !important;
+            font-size: 18px !important;
+        }
+
+        /* Footer */
+
+        .package-footer {
+            padding: 20px;
+            border-top: 1px solid #eee;
+        }
+
+            .package-footer .btn {
+                padding: 12px 20px;
+                border-radius: 8px;
+                font-weight: 600;
+            }
+
+        /* =========================================
+   DESKTOP
+========================================= */
+
+        @media (min-width: 1200px) {
+
+            .package-card {
+                min-height: 100%;
+            }
+
+            .package-features {
+                max-height: 1000px;
+                overflow-y: auto;
+            }
+
+                /* Scrollbar */
+
+                .package-features::-webkit-scrollbar {
+                    width: 5px;
+                }
+
+                .package-features::-webkit-scrollbar-track {
+                    background: #f1f1f1;
+                }
+
+                .package-features::-webkit-scrollbar-thumb {
+                    background: #ccc;
+                    border-radius: 10px;
+                }
+        }
+
+        /* =========================================
+   TABLET
+========================================= */
+
+        @media (max-width: 1199px) {
+
+            .package-card {
+                margin-bottom: 20px;
+            }
+        }
+
+        /* =========================================
+   MOBILE
+========================================= */
+
+        @media (max-width: 767px) {
+
+            .package-header {
+                padding: 25px 15px;
+            }
+
+                .package-header h3 {
+                    font-size: 21px;
+                }
+
+            .package-price {
+                font-size: 22px;
+            }
+
+            .package-features {
+                padding: 10px 15px;
+            }
+
+            .feature-row {
+                font-size: 12px;
+                min-height: 45px;
+            }
+
+                .feature-row b {
+                    font-size: 12px;
+                }
+
+            .package-card {
+                margin-bottom: 25px;
+            }
+        }
+    </style>
+    
     <!-- Header Start -->
     <div class="container-fluid bg-breadcrumb">
         <div class="container text-center py-5" style="max-width: 900px;">
@@ -15,484 +235,317 @@
     </div>
     <!-- Header End -->
 
-
-    <!-- Features Start -->
-    <div class="container-fluid features overflow-hidden py-5">
-        <div class="container">
-
-            <div class="row g-4 justify-content-center text-center">
-                <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="feature-item text-center p-4">
-
-                        <div class="feature-content d-flex flex-column">
-                            <h5 class="mb-3">Starter Package</h5>
-                            <h5 class="mb-3"><b style="color: red;">Rs. 7,999 + GST</b></h5>
-                            <p class="mb-3">Small businesses or startups looking to establish their online presence.</p>
-                        </div>
-
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="feature-item text-center p-4">
-
-                        <div class="feature-content d-flex flex-column">
-                            <h5 class="mb-3">Basic Package</h5>
-                            <h5 class="mb-3"><b style="color: red;">Rs. 10,999 + GST</b></h5>
-                            <p class="mb-3">Small businesses or startups looking to establish their online presence.</p>
-                        </div>
-
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="feature-item text-center p-4">
-
-                        <div class="feature-content d-flex flex-column">
-                            <h5 class="mb-3">Growth package</h5>
-                            <h5 class="mb-3"><b style="color: red;">Rs. 35,999 + GST</b></h5>
-                            <p class="mb-3">Small businesses or startups looking to establish their online presence.</p>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.7s">
-                    <div class="feature-item text-center p-4">
-
-                        <div class="feature-content d-flex flex-column">
-                            <h5 class="mb-3">Enterprise package</h5>
-                            <h5 class="mb-3"><b style="color: red;">Rs. 50,999 + GST</b></h5>
-                            <p class="mb-3">Small businesses or startups looking to establish their online presence.</p>
-
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-    <!-- Features End -->
-
-    <hr />
-
-
     <div class="container-fluid features overflow-hidden py-5">
         <div class="container">
             <div class="row g-4 justify-content-center text-center">
-                <div class="table-bordered table">
-                    <table class="table table-bordered table-hover table-responsive" style="display: block; white-space: nowrap;">
-                        <thead>
-                            <tr style="background-color:lightgrey;color:black;">
-                                
-                                <th>Key Features</th>
-                                <th>Starter Package</th>
-                                <th>Basic Package</th>
-                                <th>Growth Package</th>
-                                <th>Enterprise Package</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                
-                                <td>Infographics Designing Posts</td>
-                                <td>06</td>
-                                <td class="standard">13</td>
-                                <td>20</td>
-                                <td class="standard">25</td>
-                            </tr>
-                            <tr>
-                                <td class="starndard1">Video Or Reel Making & Editing</td>
-                                <td>1</td>
-                                <td class="standard">2</td>
-                                <td>4</td>
-                                <td class="standard">7</td>
-                            </tr>
-                            <tr>
-                                <td class="starndard1">Platforms to be handled</td>
-                                <td>2</td>
-                                <td class="standard">3</td>
-                                <td>4</td>
-                                <td class="standard">5+</td>
-                            </tr>
-                            <tr>
-                                <td>Content calendar & layout </td>
-                                <td>
-                                    <img src="img/multiply.webp" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Custom Cover Images All Channels</td>
-                                <td>1 Time </td>
-                                <td class="standard">1 Time</td>
-                                <td>1 in 3 month</td>
-                                <td class="standard">1 in 2 month</td>
-                            </tr>
-                            <tr>
-                                <td>Minimum contract duration</td>
-                                <td>6 Month</td>
-                                <td class="standard">6 Month</td>
-                                <td>6 Month</td>
-                                <td class="standard">6 Month</td>
-                            </tr>
-                            <tr>
-                                <td>Google Business Profile Managemet </td>
-                                <td>
-                                    <img src="img/multiply.webp" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Google penalty check </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Duplicate content check </td>
-                                <td>
-                                    <img src="img/multiply.webp" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Critical Analysis Website </td>
-                                <td>
-                                    <img src="img/multiply.webp" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Keyword analysis </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Back link analysis </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Competitor Analysis Website </td>
-                                <td>
-                                    <img src="img/multiply.webp" alt=""></td>
-                                <td class="standard">1 Competitor</td>
-                                <td>2 Competitor</td>
-                                <td class="standard">3 Competitor</td>
-                            </tr>
-                            <tr>
-                                <td>Website Ranking Check </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                                <td><img src="img/check4.svg" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Canonicalization SEO </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>SEO Friendly URLS </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Robots Txt Creation Analysis </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Structured Data Implementation </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Xml sitemap creation & analysis tools </td>
-                                <td>1</td>
-                                <td class="standard">3</td>
-                                <td>6</td>
-                                <td class="standard">12</td>
-                            </tr>
-                            <tr>
-                                <td>Website Speed & Page load </td>
-                                <td><img src="img/check4.svg" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                                <td><img src="img/check4.svg" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Image Optimisation (as/image) </td>
-                                <td><img src="img/multiply.webp" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                                <td><img src="img/check4.svg" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Internal linking automation strategy </td>
-                                <td>0</td>
-                                <td class="standard">1</td>
-                                <td>2</td>
-                                <td class="standard">3</td>
-                            </tr>
-                            <tr>
-                                <td>Meta tag, header tag Optimisation </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Content Optimisation Meta Tag </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Website Navigation Analysis </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Webmaster Tools - Crawl Error </td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td>
-                                    <img src="img/check4.svg" alt=""></td>
-                                <td class="standard">
-                                    <img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Business Listing </td>
-                                <td>2</td>
-                                <td class="standard">3</td>
-                                <td>5</td>
-                                <td class="standard">7+</td>
-                            </tr>
-                            <tr>
-                                <td>Search Engine Submission In SEO </td>
-                                <td>2</td>
-                                <td class="standard">5</td>
-                                <td>10</td>
-                                <td class="standard">15</td>
-                            </tr>
-                            <tr>
-                                <td>Article Submission Websites </td>
-                                <td>1</td>
-                                <td class="standard">2</td>
-                                <td>5</td>
-                                <td class="standard">6</td>
-                            </tr>
-                            <tr>
-                                <td>Classified Submission </td>
-                                <td>5</td>
-                                <td class="standard">10</td>
-                                <td>20</td>
-                                <td class="standard">30</td>
-                            </tr>
-                            <tr>
-                                <td>Review Posting / Only On GMB </td>
-                                <td>0</td>
-                                <td class="standard">3</td>
-                                <td>6</td>
-                                <td class="standard">10</td>
-                            </tr>
-                            <tr>
-                                <td>Blog Submission Websites </td>
-                                <td>2</td>
-                                <td class="standard">5</td>
-                                <td>10</td>
-                                <td class="standard">15</td>
-                            </tr>
-                            <tr>
-                                <td>Blog Writing </td>
-                                <td>0</td>
-                                <td class="standard">1</td>
-                                <td>2</td>
-                                <td class="standard">3</td>
-                            </tr>
-                            <tr>
-                                <td>Website 2.0 Submission </td>
-                                <td>0</td>
-                                <td class="standard">2</td>
-                                <td>3</td>
-                                <td class="standard">5+</td>
-                            </tr>
-                            <tr>
-                                <td>Social Bookmarking List </td>
-                                <td>5</td>
-                                <td class="standard">10</td>
-                                <td>20</td>
-                                <td class="standard">35</td>
-                            </tr>
-                            <tr>
-                                <td>Image Promotion & Submissions </td>
-                                <td>05</td>
-                                <td class="standard">10</td>
-                                <td>15</td>
-                                <td class="standard">25</td>
-                            </tr>
-                            <tr>
-                                <td>Directory Submission Website List </td>
-                                <td>2</td>
-                                <td class="standard">5</td>
-                                <td>10</td>
-                                <td class="standard">20</td>
-                            </tr>
-                            <tr>
-                                <td>Video Marketing & Submission </td>
-                                <td>0</td>
-                                <td class="standard">3</td>
-                                <td>5</td>
-                                <td class="standard">10</td>
-                            </tr>
-                            <tr>
-                                <td>Forum Submission Sites List </td>
-                                <td>0</td>
-                                <td class="standard">2</td>
-                                <td>3</td>
-                                <td class="standard">7</td>
-                            </tr>
-                            <tr>
-                                <td>Infographic Promotion & Submission </td>
-                                <td>05</td>
-                                <td class="standard">10</td>
-                                <td>15</td>
-                                <td class="standard">25</td>
-                            </tr>
-                            <tr>
-                                <td>Google Analytics & Ranking Report </td>
-                                <td><img src="img/check4.svg" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                                <td><img src="img/check4.svg" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Representative For Monitoring Of Work </td>
-                                <td><img src="img/multiply.webp" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                                <td><img src="img/check4.svg" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Quarterly Performance Report </td>
-                                <td><img src="img/multiply.webp" alt=""></td>
-                                <td class="standard"><img src="img/multiply.webp" alt=""></td>
-                                <td><img src="img/check4.svg" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Bi - Weekly Review Sessions </td>
-                                <td>
-                                    <img src="img/multiply.webp" alt=""></td>
-                                <td class="standard">02</td>
-                                <td>05</td>
-                                <td class="standard">09</td>
-                            </tr>
-                            <tr>
-                                <td>Dedicated Marketing & Strategy Team </td>
-                                <td><img src="img/multiply.webp" alt=""></td>
-                                <td class="standard"><img src="img/multiply.webp" alt=""></td>
-                                <td><img src="img/multiply.webp" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>On - Site Help & Support </td>
-                                <td><img src="img/multiply.webp" alt=""></td>
-                                <td class="standard"><img src="img/multiply.webp" alt=""></td>
-                                <td><img src="img/multiply.webp" alt=""></td>
-                                <td class="standard"><img src="img/check4.svg" alt=""></td>
-                            </tr>
-                            <tr>
-                                <td>Paid Marketing Support(Monthly) </td>
-                                <td><img src="img/multiply.webp" alt=""></td>
-                                <td class="standard">1 Ad Manage</td>
-                                <td>2 Ad Manage</td>
-                                <td class="standard">3 Ad Manage</td>
-                            </tr>
-                            <tr style="background-color:lightgrey;color:black;">
-                                <td class="none-border">Price</td>
-                                <td>Rs. 7,999/ Month</td>
-                                <td class="standard">Rs. 10,999/ Month</td>
-                                <td>Rs. 35,999/ Month</td>
-                                <td class="standard">Rs. 50,999/ Month</td>
-                            </tr>
-                        </tbody>
-                    </table>
+
+                <!-- Pricing Packages Start -->
+                <div class="container-fluid features overflow-hidden py-5">
+                    <div class="container">
+
+                        <div class="row g-4">
+
+                            <!-- ================= BASIC PACKAGE ================= -->
+                            <div class="col-lg-6 col-xl-3">
+                                <div class="package-card">
+
+                                    <div class="package-header">
+                                        <h3>BASIC</h3>
+                                        <div class="package-price">
+                                            Rs. 8,999 <span>/ Month</span>
+                                        </div>
+                                        <p>Small businesses or startups looking to establish their online presence.</p>
+                                    </div>
+
+                                    <div class="package-features">
+
+                                        <div class="feature-row">
+                                            <span>Infographic Posts</span>
+                                            <b>05</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Event Post</span>
+                                            <b>1</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Reel</span>
+                                            <b>2</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Thumbnails</span>
+                                            <b>2</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Platforms</span>
+                                            <b>2</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Stories</span>
+                                            <b>5</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Instagram Highlight</span>
+                                            <b>1</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>WhatsApp Templates</span>
+                                            <b>2</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Photo/Video Shoot Visit</span>
+                                            <b>1</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Meta Ad</span>
+                                            <b>1</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Monthly Performance Report</span>
+                                            <img src="img/check4.svg" />
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Custom Cover Image</span>
+                                            <b>1 Time</b>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="package-footer">
+                                        <a href="get-qutation.aspx?ref=basic" class="btn btn-primary w-100">Book Now</a>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- ================= PRO PACKAGE ================= -->
+                            <div class="col-lg-6 col-xl-3">
+                                <div class="package-card popular">
+
+                                    <div class="popular-badge">POPULAR</div>
+
+                                    <div class="package-header">
+                                        <h3>PRO</h3>
+                                        <div class="package-price">
+                                            Rs. 15,999 <span>/ Month</span>
+                                        </div>
+                                        <p>For growing businesses that need stronger SEO and digital marketing.</p>
+                                    </div>
+
+                                    <div class="package-features">
+
+                                        <div class="feature-row">
+                                            <span>Infographic Posts</span>
+                                            <b>10</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Carousels</span>
+                                            <b>1</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Event Posts</span>
+                                            <b>2</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Reels</span>
+                                            <b>4</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>YouTube Videos</span>
+                                            <b>1</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Thumbnails</span>
+                                            <b>5</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Platforms</span>
+                                            <b>3</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Stories</span>
+                                            <b>7</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Highlights</span>
+                                            <b>2</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>WhatsApp Templates</span>
+                                            <b>2</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>GBP Optimization</span>
+                                            <img src="img/check4.svg" />
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Local SEO Keyword</span>
+                                            <b>3</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Google Maps Optimization</span>
+                                            <img src="img/check4.svg" />
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Shoot Visit</span>
+                                            <b>1</b>
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Content Calendar</span>
+                                            <img src="img/check4.svg" />
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Meta Ads</span>
+                                            <img src="img/check4.svg" />
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Lead Generation</span>
+                                            <img src="img/check4.svg" />
+                                        </div>
+
+                                        <div class="feature-row">
+                                            <span>Monthly Performance Report</span>
+                                            <img src="img/check4.svg" />
+                                        </div>
+
+                                    </div>
+
+                                    <div class="package-footer">
+                                        <a href="get-qutation.aspx?ref=pro" class="btn btn-primary w-100">Book Now
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- ================= PREMIUM PACKAGE ================= -->
+                            <div class="col-lg-6 col-xl-3">
+                                <div class="package-card">
+
+                                    <div class="package-header">
+                                        <h3>PREMIUM</h3>
+                                        <div class="package-price">
+                                            Rs. 29,999 <span>/ Month</span>
+                                        </div>
+                                        <p>Advanced digital marketing and SEO for targeting higher growth.</p>
+                                    </div>
+
+                                    <div class="package-features">
+
+                                        <div class="feature-row"><span>Infographic Posts</span><b>15</b></div>
+                                        <div class="feature-row"><span>Carousels</span><b>2</b></div>
+                                        <div class="feature-row"><span>Event Posts</span><b>2</b></div>
+                                        <div class="feature-row"><span>Reels</span><b>4</b></div>
+                                        <div class="feature-row"><span>YouTube Videos</span><b>2</b></div>
+                                        <div class="feature-row"><span>Thumbnails</span><b>6</b></div>
+                                        <div class="feature-row"><span>Platforms</span><b>4</b></div>
+                                        <div class="feature-row"><span>Stories</span><b>10</b></div>
+                                        <div class="feature-row"><span>Highlights</span><b>4</b></div>
+                                        <div class="feature-row"><span>WhatsApp Templates</span><b>5</b></div>
+                                        <div class="feature-row"><span>GBP Optimization</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Local SEO Keywords</span><b>5</b></div>
+                                        <div class="feature-row"><span>Google Maps Optimization</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Shoot Visits</span><b>2</b></div>
+                                        <div class="feature-row"><span>Content Calendar</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Google Ads + Meta Ads</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Lead Generation</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>E-commerce Campaigns</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Landing Page Optimization</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Monthly Performance Report</span><img src="img/check4.svg" /></div>
+                                        
+
+                                    </div>
+
+                                    <div class="package-footer">
+                                        <a href="get-qutation.aspx?ref=premium" class="btn btn-primary w-100">Book Now
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- ================= ENTERPRISE PACKAGE ================= -->
+                            <div class="col-lg-6 col-xl-3">
+                                <div class="package-card enterprise">
+
+                                    <div class="package-header">
+                                        <h3>ENTERPRISE</h3>
+                                        <div class="package-price">
+                                            Rs. 59,999 <span>/ Month</span>
+                                        </div>
+                                        <p>Complete digital marketing support with a dedicated strategy team.</p>
+                                    </div>
+
+                                    <div class="package-features">
+
+                                        <div class="feature-row"><span>Infographic Posts</span><b>20</b></div>
+                                        <div class="feature-row"><span>Carousels</span><b>4</b></div>
+                                        <div class="feature-row"><span>Event Posts</span><b>2</b></div>
+                                        <div class="feature-row"><span>Reels</span><b>6</b></div>
+                                        <div class="feature-row"><span>YouTube Videos</span><b>4</b></div>
+                                        <div class="feature-row"><span>Thumbnails</span><b>10</b></div>
+                                        <div class="feature-row"><span>Platforms</span><b>6+</b></div>
+                                        <div class="feature-row"><span>Stories</span><b>15</b></div>
+                                        <div class="feature-row"><span>Highlights</span><b>8</b></div>
+                                        <div class="feature-row"><span>WhatsApp Templates</span><b>15</b></div>
+                                        <div class="feature-row"><span>GBP Optimization</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Local SEO Keywords</span><b>10</b></div>
+                                        <div class="feature-row"><span>Google Maps Optimization</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Shoot Visits</span><b>2</b></div>
+                                        <div class="feature-row"><span>Drone Shoot</span><b>1</b></div>
+                                        <div class="feature-row"><span>Content Calendar</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Google Ads + Meta Ads</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Lead Generation</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>E-commerce Campaigns</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Landing Page Optimization</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Conversion Tracking & Analytics</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Campaign Optimization</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Dedicated Team Members</span><img src="img/check4.svg" /></div>
+                                        <div class="feature-row"><span>Monthly Performance Report</span><img src="img/check4.svg" /></div>
+                                        
+
+                                    </div>
+
+                                    <div class="package-footer">
+                                        <a href="get-qutation.aspx?ref=enterprise" class="btn btn-primary w-100">Book Now
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
                 </div>
+                <!-- Pricing Packages End -->
+
             </div>
         </div>
     </div>

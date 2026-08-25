@@ -35,7 +35,7 @@
                     <div class="col-md-2 card p-4 m-1" style="height: 200px; background-color: #febfda;">
                         <a href="facebook.aspx">
                         <center>
-                            <b style="color: black;">FaceBook</b>
+                            <b style="color: black;">Facebook</b>
                             <br />
                             <br />
                             <img src="img/facebook.webp" style="width: 80px; height: auto;" />
