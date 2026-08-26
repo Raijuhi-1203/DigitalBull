@@ -17,6 +17,7 @@ public partial class get_qutation : System.Web.UI.Page
     protected void btnsend_ServerClick(object sender, EventArgs e)
     {
         string packageName = Request.QueryString[0].ToUpper(); ;
+
         try
         {
             MailMessage mail = new MailMessage();
@@ -215,7 +216,12 @@ public partial class get_qutation : System.Web.UI.Page
 
         }
 
-        Response.Redirect("print-receipt.aspx?ref=" + packageName + "&name="+name.Text+"&mobileno="+number.Text+"&email="+email.Text+"&address="+address.Text+"");
+        Context.Items["Package"] = packageName;
+        Context.Items["BName"] = name.Text;
+        Context.Items["Mobileno"] = number.Text;
+        Context.Items["Address"] = address.Text;
+        Context.Items["Email"] = email.Text;
+        Server.Transfer("print-receipt.aspx");
 
     }
 }

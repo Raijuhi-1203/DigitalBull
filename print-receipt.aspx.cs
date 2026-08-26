@@ -20,15 +20,28 @@ public partial class Admin_print_receipt : System.Web.UI.Page
     {
         if (!Page.IsPostBack)
         {
+
+            string packageName = Context.Items["Package"].ToString();
+            string cname = Context.Items["BName"].ToString();
+            string mail = Context.Items["Email"].ToString();
+            string add = Context.Items["Address"].ToString();
+            string mob = Context.Items["Mobileno"].ToString();
+
+            if (string.IsNullOrEmpty(packageName))
+            {
+                Response.Redirect("get-qutation.aspx");
+                return;
+            }
+
             date.InnerText = DateTime.Now.ToString("dd-MMM-yyyy HH:mm tt");
 
-            client_name.InnerText = Request.QueryString[1];
-            email.InnerText = Request.QueryString[3];
-            mobileno.InnerText = Request.QueryString[2];
-            package.InnerText = Request.QueryString[0];
-            address.InnerText = Request.QueryString[4];
+            client_name.InnerText = cname;
+            email.InnerText = mail;
+            mobileno.InnerText = mob;
+            package.InnerText = packageName;
+            address.InnerText = add;
 
-            SqlDataReader dr_data = mst.Select_Operation2("select * from package where name='" + Request.QueryString[0] + "'");
+            SqlDataReader dr_data = mst.Select_Operation2("select * from package where name='" + packageName + "'");
             if (dr_data.Read())
             {
                 services.Text = dr_data["details"].ToString();
