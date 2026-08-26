@@ -3,10 +3,7 @@
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="Server">
    
     <style>
-        /* =========================================
-   PACKAGE CARD DESIGN
-========================================= */
-
+       
         .package-card {
             background: #fff;
             border-radius: 15px;
@@ -549,6 +546,5 @@
             </div>
         </div>
     </div>
-
 
 </asp:Content>

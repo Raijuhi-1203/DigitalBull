@@ -13,6 +13,7 @@ using System.Xml.Linq;
 public class Master
 {
     public SqlConnection con = new SqlConnection(ConfigurationManager.ConnectionStrings["DefaultConnection"].ConnectionString);
+    public SqlConnection con2 = new SqlConnection(ConfigurationManager.ConnectionStrings["DefaultConnection2"].ConnectionString);
     
     public Master()
     {
@@ -130,6 +131,27 @@ public class Master
             con.Close();
             con.Open();
             cmd.Connection = con;
+            cmd.CommandText = query;
+            cmd.CommandType = CommandType.Text;
+            reader = cmd.ExecuteReader(CommandBehavior.CloseConnection);
+        }
+        catch (SqlException ex)
+        {
+            throw ex;
+        }
+        return (reader);
+    }
+    
+    public SqlDataReader Select_Operation2(string query)
+    {
+       
+        SqlCommand cmd = new SqlCommand();
+        SqlDataReader reader = null;
+        try
+        {
+            con2.Close();
+            con2.Open();
+            cmd.Connection = con2;
             cmd.CommandText = query;
             cmd.CommandType = CommandType.Text;
             reader = cmd.ExecuteReader(CommandBehavior.CloseConnection);
